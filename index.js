@@ -8,6 +8,8 @@ app.get('/',(req,res) => {
     return res.json({ status: "server is up and runnig"});
 });
 
+
+
 app.listen(PORT , () =>{
     console.log(`app is running on ${PORT}`);
 });
